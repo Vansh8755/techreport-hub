@@ -1,0 +1,15 @@
+.auth-page {
+  min-height: 80vh; display: flex; align-items: center; justify-content: center;
+  padding: 40px 24px;
+}
+.auth-card {
+  width: 100%; max-width: 440px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 40px;
+}
+.auth-header { text-align: center; margin-bottom: 32px; }
+.auth-icon { font-size: 32px; color: var(--primary); display: block; margin-bottom: 12px; }
+.auth-header h1 { font-family: var(--mono); font-size: 26px; margin-bottom: 6px; }
+.auth-header p { color: var(--text2); font-size: 14px; }
+.auth-footer { text-align: center; margin-top: 24px; font-size: 14px; color: var(--text2); }
+.auth-footer a { color: var(--primary-light); font-weight: 600; }

@@ -1,0 +1,31 @@
+.bookmarks-page { padding: 48px 0 80px; }
+.bookmarks-header { margin-bottom: 32px; }
+.bookmarks-count { font-size: 14px; color: var(--text2); margin-bottom: 20px; }
+.bookmarks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.bookmarks-empty {
+  text-align: center;
+  padding: 80px 24px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+.empty-icon {
+  font-size: 56px;
+  margin-bottom: 20px;
+  display: block;
+}
+.bookmarks-empty h2 {
+  font-size: 24px; font-weight: 700;
+  margin-bottom: 10px;
+}
+.bookmarks-empty p {
+  color: var(--text2); font-size: 15px;
+  margin-bottom: 28px; line-height: 1.6;
+}
+.empty-actions {
+  display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+}

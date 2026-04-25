@@ -1,0 +1,28 @@
+.upload-page { padding: 48px 0 80px; }
+.upload-form { max-width: 800px; }
+.file-drop {
+  border: 2px dashed var(--border); border-radius: var(--radius);
+  padding: 48px; text-align: center; margin-bottom: 32px;
+  transition: all 0.2s; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 12px;
+  color: var(--text2);
+}
+.file-drop:hover, .file-drop.drag-over {
+  border-color: var(--primary); background: rgba(124,106,247,0.05);
+}
+.file-drop.has-file { border-style: solid; border-color: var(--accent2); }
+.file-drop svg { color: var(--text3); }
+.file-drop p { font-size: 15px; }
+.file-drop .hint { font-size: 13px; color: var(--text3); }
+.file-selected {
+  display: flex; align-items: center; gap: 12px;
+  color: var(--accent2); font-weight: 600;
+}
+.file-icon { font-size: 28px; }
+.upload-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.upload-actions { margin-top: 32px; display: flex; align-items: center; gap: 16px; }
+.upload-actions .hint { font-size: 13px; color: var(--text3); }
+
+@media (max-width: 600px) {
+  .upload-grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,46 @@
+.admin-page { padding: 48px 0 80px; }
+.admin-tabs { display: flex; gap: 8px; margin-bottom: 32px; border-bottom: 1px solid var(--border); padding-bottom: 0; }
+.tab-btn {
+  padding: 10px 20px; background: none; border: none; color: var(--text2);
+  font-size: 15px; font-weight: 600; cursor: pointer;
+  border-bottom: 2px solid transparent; margin-bottom: -1px;
+  transition: all 0.2s;
+}
+.tab-btn:hover { color: var(--text); }
+.tab-btn.active { color: var(--primary); border-bottom-color: var(--primary); }
+
+.admin-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.admin-stat-card { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.admin-stat-val { font-size: 32px; font-weight: 700; }
+.admin-stat-label { font-size: 13px; color: var(--text2); }
+
+.filter-tabs { display: flex; gap: 8px; margin-bottom: 20px; }
+.filter-tab {
+  padding: 6px 16px; border-radius: 99px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text2); font-size: 13px; font-weight: 600;
+  cursor: pointer; text-transform: capitalize; transition: all 0.2s;
+}
+.filter-tab.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+.admin-table { display: flex; flex-direction: column; gap: 12px; }
+.admin-report-row, .admin-user-row {
+  display: flex; justify-content: space-between; align-items: center;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 16px 20px;
+}
+.admin-report-info h3, .admin-user-info h3 { font-size: 15px; font-weight: 600; margin-bottom: 4px; display: flex; align-items: center; gap: 8px; }
+.admin-report-info p, .admin-user-info p { font-size: 13px; color: var(--text2); }
+.admin-report-info .date, .admin-user-info .date { font-size: 12px; color: var(--text3); }
+.admin-actions { display: flex; gap: 8px; }
+.admin-user-row { gap: 16px; }
+.admin-user-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; color: white; flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .admin-stats { grid-template-columns: repeat(2, 1fr); }
+  .admin-report-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+}
